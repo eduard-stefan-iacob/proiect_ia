@@ -1,0 +1,17 @@
+topology=gbest
+mpi_procs=8
+swarm_size=128
+max_iters=500
+num_turbines=40
+map_path=maps/default_map.txt
+wind_speed=10.00
+wind_dir_deg=180.00
+seed=42
+best_fitness=-44932.335799
+power_kw=44932.3358
+efficiency=0.970538
+dist_violation=0.0000
+obstacles=0
+time_total_s=0.049797
+time_compute_s=0.046878
+time_comm_s=0.007503

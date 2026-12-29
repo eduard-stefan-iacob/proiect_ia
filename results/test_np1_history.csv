@@ -1,0 +1,3 @@
+iter,gbest_fitness,power_kw,efficiency,dist_violation,obstacles,diversity
+0,2987985.0372,23349.3517,0.806954,245.4113,0,4082.5295
+300,-27729.1185,27729.1202,0.958318,0.0059,0,343.1438
